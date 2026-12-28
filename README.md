@@ -1,34 +1,34 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Haricharan
-==================================================================================================================================
+<img src="assets/header.svg" width="100%" alt="Haricharan Ragunathan. Embedded systems, FPGA and RTL. Fascinated by how electronics work, from the circuit board all the way down to the silicon.">
 
-Software Engineer
------------------
+I build embedded systems, from firmware for an electric vehicle's dashboard to a drone that checks plant health.
 
-I’ve always been captivated by the challenge of turning code into powerful systems and applications, starting with hands-on college projects that laid the foundation for my journey. From embedded firmware design, where I learned to optimize software for hardware, to exploring the expansive world of cloud computing and system design, my passion has been about bridging the gap between low-level systems and high-level architectures. Each step, from coding efficient embedded systems to understanding scalable cloud infrastructures, has fueled my desire to create innovative, impactful solutions across diverse technologies.
+Now I'm working my way down to the silicon, exploring electronic system design, FPGA programming and RTL.
 
-* 🌍  I'm based in Tamilnadu , India
-* 🖥️  See my portfolio at [Hari's Portfolio](http://portfolio-rh-azure.vercel.app/)
-* ✉️  You can contact me at [hariragu2831@gmail.com](mailto:hariragu2831@gmail.com)
-* 🧠  I'm learning quite number of tools and languages like python , LabVIEW , Azure etc
-* 🤝  I'm open to collaborating on Projects , startups and any interesting engineering stuffs that has real world impact
-* ⚡  Yeah I'm planning to become the next tony stark
+## Skills
 
-### Skills
+| Area | What I use |
+| :-- | :-- |
+| **Hardware testing** | Hardware bring-up, timing characterization, conformance testing, fault injection, test automation |
+| **Protocols** | I2C, SPI, CAN, SMBus, PMBus |
+| **FPGA and HDL** | Verilog, VHDL, RTL design, clock domain crossing, FSMs, Vivado, Lattice Radiant, LabVIEW FPGA |
+| **Software** | LabVIEW, Python, C#/.NET, Embedded C, gRPC, Git, Linux |
+| **Web and cloud** | Next.js, TypeScript, Tailwind, Firebase, Azure |
 
+## Projects
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://appwrite.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/appwrite-colored.svg" width="36" height="36" alt="Appwrite" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" /></a><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" width="36" height="36" alt="Raspberry Pi" /></a>
-</p>
+**[EV digital dashboard](https://github.com/HariCharanR/EV_Dashboard_Firmware_using_stm)** · Embedded C, STM32F446, CAN, UART<br>Firmware for an electric vehicle's dashboard. It requests battery and motor data over CAN, including charge, current, voltage and temperature, and shows it on a DWIN display.
 
+**Hawk, an agriculture drone** · Python, OpenCV, NVIDIA Jetson, Azure<br>Photographs leaves, classifies them as healthy or not with Azure Custom Vision, and sends each result with its location to Azure IoT.
 
-### Socials
+## How I work
 
-<p align="left"> <a href="https://discord.com/users/kakarot5822" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/HariCharanR" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in//haricharan-ragunathan-5bb91420a" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/21188696/hari-charan" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a></p>
+- **Spec first.** I start from the spec, down to the exact section, table and figure.
+- **Design before code.** I write the design down before the first line of RTL.
+- **Verify before release.** Open items get flagged for checking, never guessed.
+- **Find the actual cause.** I follow the logs step by step to the root cause.
 
-### Badges
+## Contact
 
-<b>My GitHub Stats</b>
+I'm always up for a conversation about electronics, whether it's a collaboration or something you're building.
 
-<a href="http://www.github.com/HariCharanR"><img src="https://github-readme-stats.vercel.app/api?username=HariCharanR&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="HariCharanR's GitHub stats" /></a>
-
-<a href="https://github.com/HariCharanR" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariCharanR&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+[Email](mailto:hariragu2831@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/21188696/hari-charan)

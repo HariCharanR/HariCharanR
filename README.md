@@ -9,7 +9,7 @@ Now I'm working my way down to the silicon, exploring electronic system design, 
 | Area | What I use |
 | :-- | :-- |
 | **Hardware testing** | Hardware bring-up, timing characterization, conformance testing, fault injection, test automation |
-| **Protocols** | I2C, SPI, CAN, SMBus, PMBus |
+| **Protocols** | I2C, SMBus, PMBus, I3C, SPMI, RFFE, SoundWire |
 | **FPGA and HDL** | Verilog, VHDL, RTL design, clock domain crossing, FSMs, Vivado, Lattice Radiant, LabVIEW FPGA |
 | **Software** | LabVIEW, Python, C#/.NET, Embedded C, gRPC, Git, Linux |
 | **Web and cloud** | Next.js, TypeScript, Tailwind, Firebase, Azure |
